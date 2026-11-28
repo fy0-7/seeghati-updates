@@ -1,12 +1,12 @@
 {
- "version": "2.7.0",
- "url": "https://github.com/fy0-7/seeghati-updates/releases/download/v2.7.0/Seeghati-Setup.exe",
- "sha256": "c447e932b21345e0e696294262d7202db6c6ed8a018bc3e17ba9d0da5f4529a6",
- "size": 104056842,
- "notes": "Seeghati 2.7.0: new Edit PDF - change the text already in a PDF, add text, pictures, shapes, links and form fields, watermarks, page numbers, headers and footers, fill and lock forms, organise, resize, print several pages per sheet, split. Arabic and English. Your files still never leave your PC.",
+ "version": "2.8.0",
+ "url": "https://github.com/fy0-7/seeghati-updates/releases/download/v2.8.0/Seeghati-Setup.exe",
+ "sha256": "8ff4069b025deeddb81035c6ea11817cdd4d8ac3536e00890e16acdccc036b27",
+ "size": 130440489,
+ "notes": "Seeghati 2.8.0: a new look - ivory and ink with Arabic Kufi lettering, a braided wheel and a new icon. New picture editor: light and colour sliders, 12 looks, crop and straighten, drawing, arrows, text and undo. New formats: PDF and Word to Markdown and EPUB, Excel to TSV, TAR archives, OPUS, AIFF, WMA and WMV. New video and sound tools - crop, speed, split into parts, save frames, waveform video - and picture collages. Hold Ctrl on the wheel to copy, move, ZIP and more. Scanned pages read about a third faster, Edit PDF can rotate pages, and difficult PDFs convert better. Your files still never leave your PC.",
  "channel": "public",
  "rollout": 100,
  "pulled": [],
- "sig": "dRuynDOK0FzlrENEoMEm+m5ligFHIz7T5WLS1sQRlU/6G1zGloEI5+RZhr/S2/EuX0roBfY93clqEHuOmjUFBw==",
- "sig2": "a7GkF4Qi390xS0vwRd6KW2PUB0kN0KNdZPpyIFRoI5T2SBSHeNAlXfUd0f7+QTB5bCD/3gys4HiaeYjrEi7vDg=="
+ "sig": "1Y141HI4sWx4XJ5HoILJMOQsskPi8f4AoNKkSc5+qmLmLtIpH//QmH8KXsiZxrJsbvqB3tMmHgC14JVBw75CCA==",
+ "sig2": "7bawTxVZd4M7bKOCylomy/lWQg3vZCM86r2SE9rpn+I3eaBLV30RVhu1vwo3e/U3M24ATtLCCXBSaV+BblrYAA=="
 }
