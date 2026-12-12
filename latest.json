@@ -1,12 +1,12 @@
 {
- "version": "2.8.0",
- "url": "https://github.com/fy0-7/seeghati-updates/releases/download/v2.8.0/Seeghati-Setup.exe",
- "sha256": "8ff4069b025deeddb81035c6ea11817cdd4d8ac3536e00890e16acdccc036b27",
- "size": 130440489,
- "notes": "Seeghati 2.8.0: a new look - ivory and ink with Arabic Kufi lettering, a braided wheel and a new icon. New picture editor: light and colour sliders, 12 looks, crop and straighten, drawing, arrows, text and undo. New formats: PDF and Word to Markdown and EPUB, Excel to TSV, TAR archives, OPUS, AIFF, WMA and WMV. New video and sound tools - crop, speed, split into parts, save frames, waveform video - and picture collages. Hold Ctrl on the wheel to copy, move, ZIP and more. Scanned pages read about a third faster, Edit PDF can rotate pages, and difficult PDFs convert better. Your files still never leave your PC.",
+ "version": "2.9.0",
+ "url": "https://github.com/fy0-7/seeghati-updates/releases/download/v2.9.0/Seeghati-Setup.exe",
+ "sha256": "f4503b929d715f9d7ea797fb137d5507b2640e9ca7335519e318c7aa0b68a7f1",
+ "size": 167869228,
+ "notes": "Seeghati 2.9.0: new Translate - Word, Excel, PowerPoint, PDF (scans too), pictures and subtitles from Arabic to English or English to Arabic, all on your PC, with every number checked; ID cards and forms in pictures translate field by field on their own background. New Snip - Ctrl+Alt+O copies the text of anything on your screen, Ctrl+Alt+T copies it translated. Edit PDF can add and remove table rows and columns; Edit as PDF opens pictures of pages for editing; tables in pictures become real Word tables. New PDF to Word setting (real tables or exact look), Info shows what kind of text a PDF has, and the ZATCA check reads SADAD bills. The licence needs the internet only once every 30 days. Better scans, drawings and difficult files. Your files still never leave your PC.",
  "channel": "public",
  "rollout": 100,
  "pulled": [],
- "sig": "1Y141HI4sWx4XJ5HoILJMOQsskPi8f4AoNKkSc5+qmLmLtIpH//QmH8KXsiZxrJsbvqB3tMmHgC14JVBw75CCA==",
- "sig2": "7bawTxVZd4M7bKOCylomy/lWQg3vZCM86r2SE9rpn+I3eaBLV30RVhu1vwo3e/U3M24ATtLCCXBSaV+BblrYAA=="
+ "sig": "pcPps/DBB+YqbSXTszBI3QsQLf022Sc00spSS8c+4XxTgf4XsHtQ6Uii8Ttf46BlpaoYZwuRD8QVdPhI6KgBBg==",
+ "sig2": "ZSz3qgXcVnj3J14kNewSkQFrhUzfPrOgVjtUr+Zpspdd88lDvFZYpkeifHjvmoGXqVxosJ2lf/UWRSM/oTgHCw=="
 }
