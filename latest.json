@@ -1,12 +1,12 @@
 {
- "version": "2.9.2",
- "url": "https://github.com/fy0-7/seeghati-updates/releases/download/v2.9.2/Seeghati-Setup.exe",
- "sha256": "1dbd92073f604a9b6c8dc29fbcc7a2f788b2eeb0f47e6524e2480f1acfdfa1ba",
- "size": 170410469,
- "notes": "Seeghati 2.9.2: A new look. Softer windows with rounded panels and a fine braided line under the title. Light and dark: choose Light mode, Dark mode or Follow system in Settings - General - Appearance. A calmer wheel with one plain braided ring. PDF to Word keeps paragraphs and bullet points whole. Tilted scans are turned level before reading. CSV columns are as wide as their text. Edit PDF tables: rows grow as you type and lines can be dragged. Your files still never leave your PC.",
+ "version": "2.9.3",
+ "url": "https://github.com/fy0-7/seeghati-updates/releases/download/v2.9.3/Seeghati-Setup.exe",
+ "sha256": "8fb7fd329b744ded233dd9744d09f9e65744bb3dc220e9849e3d60f96eece853",
+ "size": 170435062,
+ "notes": "Seeghati 2.9.3: A fix for PDFs whose fonts are missing some letters - 2.9.2 could put wrong letters and numbers in the Word file for them. Markdown files are set as a page with headings, lists and tables. Text files no longer print colour codes. TSV files no longer cut long text. Your files still never leave your PC.",
  "channel": "public",
  "rollout": 100,
  "pulled": [],
- "sig": "I/XnDjUV5MZzKATx0iEgINflNmMrN3HOy9rREdbbRR3PDEiRy2gG4b0+lpk5tvTz2YO9kM+S9aoXeqEaIoNRAw==",
- "sig2": "TdXadmcQbMuG+RkyXtyNDA0Uz7xogV5+OVgFGmlw+LeQGckXiYX3pY7HXhg5lUUWQtvIYFKbjX4euGLYTK9nDQ=="
+ "sig": "xzPb1nhFaPp2rms9EC4MsDKfl27km0sgN8jVoo/BPzqT+yxLhhiF7iKeJdl0QPojd9D05CJowqPVS0VDaFrrCw==",
+ "sig2": "FOC+JGMiAhjaeaauLNiUvs8bnBdb8KtVta6Y03rxratwLDyiEzV/QcQWpRZABMzLGojJXMBFgIZI8H8c1aGMCQ=="
 }
