@@ -1,12 +1,12 @@
 {
- "version": "2.9.1",
- "url": "https://github.com/fy0-7/seeghati-updates/releases/download/v2.9.1/Seeghati-Setup.exe",
- "sha256": "1dfdd28815e241200f6279a4cea6d6a9a4e622ef0100b6b0c0ff9832a39275b9",
- "size": 169454262,
- "notes": "Seeghati 2.9.1: Compress now works on every kind of file - Word, Excel, PowerPoint, OpenDocument, EPUB, archives, 3D models, drawings, subtitles and text. PDFs that would not shrink before (printed to PDF, drawn text, scans) now get much smaller, with logos, signatures and stamps kept in colour. Old .doc, .xls and .ppt files are saved in the newer, much smaller format. If a file is already as small as it can be, Seeghati says so. New: Chinese translation (Chinese - English, Arabic - Chinese), including pictures, scanned pages and snips. New: choose what each wheel shows (Settings - General - The wheel). Better translation of specification sheets and manuals. Your files still never leave your PC.",
+ "version": "2.9.2",
+ "url": "https://github.com/fy0-7/seeghati-updates/releases/download/v2.9.2/Seeghati-Setup.exe",
+ "sha256": "1dbd92073f604a9b6c8dc29fbcc7a2f788b2eeb0f47e6524e2480f1acfdfa1ba",
+ "size": 170410469,
+ "notes": "Seeghati 2.9.2: A new look. Softer windows with rounded panels and a fine braided line under the title. Light and dark: choose Light mode, Dark mode or Follow system in Settings - General - Appearance. A calmer wheel with one plain braided ring. PDF to Word keeps paragraphs and bullet points whole. Tilted scans are turned level before reading. CSV columns are as wide as their text. Edit PDF tables: rows grow as you type and lines can be dragged. Your files still never leave your PC.",
  "channel": "public",
  "rollout": 100,
  "pulled": [],
- "sig": "KQ3Fo7HEbXElSXBexfAl27EgdaXPfEtauoFrsrcx4EdafyP2dhImCiTlXODfmofQ8xIZ1nvTeQw8jOWav/dQDw==",
- "sig2": "WEXWpXTXgZ0dII16TiI7s6eUB0+Sy6p633vpEX5AR0c/P2YuQyGk5WTMmauX5SgdnCi23T3Go+piFogxo3HNCQ=="
+ "sig": "I/XnDjUV5MZzKATx0iEgINflNmMrN3HOy9rREdbbRR3PDEiRy2gG4b0+lpk5tvTz2YO9kM+S9aoXeqEaIoNRAw==",
+ "sig2": "TdXadmcQbMuG+RkyXtyNDA0Uz7xogV5+OVgFGmlw+LeQGckXiYX3pY7HXhg5lUUWQtvIYFKbjX4euGLYTK9nDQ=="
 }
